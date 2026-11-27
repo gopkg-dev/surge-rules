@@ -99,61 +99,12 @@
       "name": "GlobalMedia.png",
       "description": "国外媒体",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/GlobalMedia.png"
-    },
-    {
-      "name": "Country-Hong_Kong.png",
-      "description": "香港节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-Hong_Kong.png"
-    },
-    {
-      "name": "Country-United_States.png",
-      "description": "美国节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-United_States.png"
-    },
-    {
-      "name": "Country-Japan.png",
-      "description": "日本节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-Japan.png"
-    },
-    {
-      "name": "Country-Taiwan.png",
-      "description": "台湾节点",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png"
-    },
-    {
-      "name": "Country-China.png",
-      "description": "中国大陆",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-China.png"
-    },
-    {
-      "name": "Country-South_Korea.png",
-      "description": "韩国节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-South_Korea.png"
-    },
-    {
-      "name": "Country-Singapore.png",
-      "description": "新加坡节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-Singapore.png"
-    },
-    {
-      "name": "Country-Germany.png",
-      "description": "德国节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-Germany.png"
-    },
-    {
-      "name": "Country-United_Kingdom.png",
-      "description": "英国节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-United_Kingdom.png"
-    },
-    {
-      "name": "Country-France.png",
-      "description": "法国节点",
-      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Country-France.png"
-    },
-    {
-      "name": "Country-Mexico.png",
-      "description": "墨西哥节点",
-      "url": "https://flagcdn.com/w160/mx.png"
     }
-  ]
+  ],
+  "flag_directory": {
+    "repo": "Semporia/Hand-Painted-icon",
+    "branch": "master",
+    "path": "Rounded_Rectangle",
+    "output_dir": "icons/flags"
+  }
 }

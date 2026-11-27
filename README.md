@@ -80,15 +80,17 @@ FINAL,Final,dns-failed
 
 ## 图标资源 (`icons/`)
 
-所有策略组图标已托管在仓库 `icons/` 目录（含独立的 `ChatGPT`、`Claude`、`Gemini`、`Grok`、`GitHub`、`Tailscale` 及各地区国旗图标），无需依赖外部易失效图床。
+所有策略组图标已托管在仓库 `icons/` 目录，分为两类：
 
-引用前缀：
-- Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/<Name>.png`
-- jsDelivr CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/<Name>.png`
+1. **服务与核心图标**（`icons/<Name>.png`，20 个）：
+   - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/<Name>.png`
+   - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/<Name>.png`
+   - 包含：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
 
-可用图标：
-- **核心与服务**：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
-- **地区节点**：`Country-Hong_Kong.png`、`Country-United_States.png`、`Country-Japan.png`、`Country-Taiwan.png`、`Country-China.png`、`Country-South_Korea.png`、`Country-Singapore.png`、`Country-Germany.png`、`Country-United_Kingdom.png`、`Country-France.png`、`Country-Mexico.png`
+2. **全球国家与地区国旗图标**（`icons/flags/<Country>.png`，262 个统一 `108×108` 圆角风格 PNG，来自 `Semporia/Hand-Painted-icon`）：
+   - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/flags/<Country>.png`
+   - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/flags/<Country>.png`
+   - 常用示例：`Hong_Kong.png`、`United_States.png`、`Japan.png`、`Taiwan.png`、`China.png`、`South_Korea.png`、`Singapore.png`、`Mexico.png`、`Canada.png`、`Germany.png`、`United_Kingdom.png`、`France.png`、`Netherlands.png`、`Australia.png`、`Brazil.png`、`Argentina.png`、`Turkey.png`、`Russia.png`、`Ukraine.png`、`India.png`、`Israel.png`、`United_Arab_Emirates.png`、`Greenland.png` 等（完整列表见 `icons/flags/` 目录）
 
 ## 自定义维护
 
