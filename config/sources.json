@@ -1,0 +1,336 @@
+{
+  "rulesets": [
+    {
+      "name": "OpenAI",
+      "description": "OpenAI / ChatGPT / Sora / Codex",
+      "force_no_resolve": true,
+      "min_rules": 10,
+      "exclude_domains": [
+        "algolia.net",
+        "auth0.com",
+        "browser-intake-datadoghq.com",
+        "identrust.com",
+        "intercom.io",
+        "intercomcdn.com",
+        "launchdarkly.com",
+        "static.cloudflareinsights.com"
+      ],
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list"
+        }
+      ],
+      "custom": "custom/OpenAI.list"
+    },
+    {
+      "name": "Claude",
+      "description": "Anthropic / Claude / Claude Code",
+      "force_no_resolve": true,
+      "min_rules": 5,
+      "exclude_domains": [
+        "cdn.usefathom.com"
+      ],
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list"
+        }
+      ],
+      "custom": "custom/Claude.list"
+    },
+    {
+      "name": "Gemini",
+      "description": "Google Gemini / AI Studio / DeepMind",
+      "force_no_resolve": true,
+      "min_rules": 10,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list"
+        }
+      ],
+      "custom": "custom/Gemini.list"
+    },
+    {
+      "name": "AI",
+      "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity)",
+      "force_no_resolve": true,
+      "min_rules": 30,
+      "exclude_domains": [
+        "algolia.net",
+        "auth0.com",
+        "browser-intake-datadoghq.com",
+        "cdn.usefathom.com",
+        "identrust.com",
+        "intercom.io",
+        "intercomcdn.com",
+        "launchdarkly.com",
+        "static.cloudflareinsights.com"
+      ],
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list"
+        }
+      ],
+      "custom_files": [
+        "custom/OpenAI.list",
+        "custom/Claude.list",
+        "custom/Gemini.list",
+        "custom/AI.list"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "description": "GitHub and related developer services",
+      "force_no_resolve": true,
+      "min_rules": 10,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list"
+        }
+      ],
+      "custom": "custom/GitHub.list"
+    },
+    {
+      "name": "PayPal",
+      "description": "PayPal payment services",
+      "force_no_resolve": true,
+      "min_rules": 5,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PayPal/PayPal.list"
+        }
+      ]
+    },
+    {
+      "name": "Apple",
+      "description": "Apple services & iCloud",
+      "force_no_resolve": true,
+      "min_rules": 100,
+      "sources": [
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Apple.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "description": "Microsoft services (excl. GitHub)",
+      "force_no_resolve": true,
+      "min_rules": 100,
+      "sources": [
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Microsoft.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list"
+        }
+      ]
+    },
+    {
+      "name": "Telegram",
+      "description": "Telegram domains, IP CIDRs, and ASNs (all IP/ASN with no-resolve)",
+      "force_no_resolve": true,
+      "min_rules": 20,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list"
+        },
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TelegramASN.list"
+        }
+      ]
+    },
+    {
+      "name": "YouTube",
+      "description": "YouTube streaming services",
+      "force_no_resolve": true,
+      "min_rules": 20,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/YouTube.list"
+        }
+      ]
+    },
+    {
+      "name": "TikTok",
+      "description": "TikTok international streaming services",
+      "force_no_resolve": true,
+      "min_rules": 20,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TikTok.list"
+        }
+      ]
+    },
+    {
+      "name": "ChinaMedia",
+      "description": "Mainland China streaming media",
+      "force_no_resolve": true,
+      "min_rules": 50,
+      "sources": [
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaMedia.list"
+        }
+      ]
+    },
+    {
+      "name": "GlobalMedia",
+      "description": "International streaming media (Netflix, Disney+, Spotify, etc.)",
+      "force_no_resolve": true,
+      "min_rules": 200,
+      "sources": [
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/GlobalMedia.list"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "description": "Google services",
+      "force_no_resolve": true,
+      "min_rules": 200,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Google.list"
+        }
+      ]
+    },
+    {
+      "name": "Proxy",
+      "description": "Common overseas / proxy domains",
+      "force_no_resolve": true,
+      "min_rules": 1000,
+      "exclude_domains": [
+        "ts.net"
+      ],
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list"
+        }
+      ],
+      "custom": "custom/Proxy.list"
+    },
+    {
+      "name": "Direct",
+      "description": "High-priority direct domains (Tailscale MagicDNS, local/custom direct overrides)",
+      "force_no_resolve": true,
+      "min_rules": 1,
+      "sources": [],
+      "custom": "custom/Direct.list"
+    },
+    {
+      "name": "China",
+      "description": "Mainland China domains (complete list for zero-DNS-overhead direct routing)",
+      "force_no_resolve": true,
+      "emit_domainset": true,
+      "min_rules": 5000,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list"
+        }
+      ],
+      "custom": "custom/China.list"
+    },
+    {
+      "name": "ChinaCIDR",
+      "description": "Mainland China IPv4/IPv6 CIDR fallback (intentionally resolves DNS)",
+      "force_no_resolve": false,
+      "min_rules": 2000,
+      "sources": [
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# NAME: Direct
+# DESCRIPTION: High-priority direct domains (Tailscale MagicDNS, local/custom direct overrides)
+# TOTAL: 3
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 1
+# CUSTOM:
+#   - custom/Direct.list
+
+DOMAIN,captive.apple.com
+DOMAIN,cnb.cool
+DOMAIN-SUFFIX,ts.net

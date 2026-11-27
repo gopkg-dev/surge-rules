@@ -1,0 +1,48 @@
+name: Update Surge Rules
+
+on:
+  schedule:
+    # Daily at 02:00 UTC (10:00 Asia/Shanghai)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-surge-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build Surge rulesets
+        run: |
+          {
+            echo "## Surge Rules Sync Summary"
+            echo ""
+            python3 scripts/build.py --markdown-summary
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push updated rules
+        run: |
+          if [ -z "$(git status --porcelain rules/)" ]; then
+            echo "No rule changes detected."
+            exit 0
+          fi
+
+          CHANGED_LIST=$(git status --porcelain rules/ | awk '{print $2}' | sed 's|^rules/||; s|\.list$||' | paste -sd ', ' -)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/
+          git commit -m "chore(rules): auto-update (${CHANGED_LIST})"
+          git push

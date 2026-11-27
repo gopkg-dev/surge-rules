@@ -1,0 +1,4 @@
+# 高优先级直连规则（放在分流规则顶部）
+DOMAIN-SUFFIX,ts.net
+DOMAIN,captive.apple.com
+DOMAIN,cnb.cool
