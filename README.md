@@ -78,11 +78,24 @@ GEOIP,CN,DIRECT
 FINAL,Final,dns-failed
 ```
 
+## 图标资源 (`icons/`)
+
+所有策略组图标已托管在仓库 `icons/` 目录（含独立的 `ChatGPT`、`Claude`、`Gemini`、`Grok`、`GitHub`、`Tailscale` 及各地区国旗图标），无需依赖外部易失效图床。
+
+引用前缀：
+- Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/<Name>.png`
+- jsDelivr CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/<Name>.png`
+
+可用图标：
+- **核心与服务**：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
+- **地区节点**：`Country-Hong_Kong.png`、`Country-United_States.png`、`Country-Japan.png`、`Country-Taiwan.png`、`Country-China.png`、`Country-South_Korea.png`、`Country-Singapore.png`、`Country-Germany.png`、`Country-United_Kingdom.png`、`Country-France.png`、`Country-Mexico.png`
+
 ## 自定义维护
 
 1. **新增/调整个人域名**：直接编辑 `custom/*.list`，提交推送或在 GitHub Actions 手动点击 **Run workflow** 即可重新生成 `rules/`。
 2. **新增上游源或新分类**：编辑 `config/sources.json`。
-3. **本地构建验证**：
+3. **新增或刷新图标**：编辑 `config/icons.json` 后运行 `python3 scripts/sync_icons.py`。
+4. **本地构建验证**：
    ```bash
    python3 scripts/build.py
    ```
