@@ -39,6 +39,13 @@
 > 国内环境若拉取 GitHub Raw 较慢，可将前缀替换为 jsDelivr CDN：
 > `https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/rules/<Name>.list`
 
+## 分流配置模板 (`templates/`)
+
+仓库内置开箱即用的双端配置模板（已接入本仓库全部规则集与自托管图标，仅需替换 `机场订阅` 的 `policy-path`）：
+
+- **macOS 模板**：[`templates/Surge-Mac.conf`](https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/templates/Surge-Mac.conf)（已预留原生 Tailscale + 增强模式共存配置）
+- **iOS 模板**：[`templates/Surge-iOS.conf`](https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/templates/Surge-iOS.conf)（不含 Mac 进程规则，国内域名走 `DOMAIN-SET` 省内存）
+
 ## Surge 推荐 `[Rule]` 顺序
 
 ```ini
