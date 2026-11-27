@@ -221,8 +221,10 @@ def optimize_rules(
     raw_rules: list[tuple[str, str, list[str]]],
     force_no_resolve: bool,
     exclude_domains: list[str],
+    exclude_rule_types: list[str] | None = None,
 ) -> tuple[list[str], Counter[str]]:
     excluded = {d.strip().lower().rstrip(".") for d in exclude_domains if d.strip()}
+    excluded_types = {t.strip().upper() for t in (exclude_rule_types or []) if t.strip()}
 
     domains: set[str] = set()
     suffixes: set[str] = set()
@@ -234,6 +236,8 @@ def optimize_rules(
     others: dict[str, set[str]] = {}
 
     for rule_type, value, _flags in raw_rules:
+        if rule_type in excluded_types:
+            continue
         if rule_type == "DOMAIN":
             if not is_excluded_domain(value, excluded):
                 domains.add(value)
@@ -377,6 +381,7 @@ def build_all(check_only: bool = False) -> list[dict[str, Any]]:
             raw_rules=raw_rules,
             force_no_resolve=bool(spec.get("force_no_resolve", True)),
             exclude_domains=spec.get("exclude_domains", []),
+            exclude_rule_types=spec.get("exclude_rule_types", []),
         )
 
         min_rules = int(spec.get("min_rules", 1))

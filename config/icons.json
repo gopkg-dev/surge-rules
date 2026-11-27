@@ -81,6 +81,16 @@
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Telegram.png"
     },
     {
+      "name": "X.png",
+      "description": "Twitter / X",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png"
+    },
+    {
+      "name": "Twitter.png",
+      "description": "Twitter (蓝鸟)",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png"
+    },
+    {
       "name": "YouTube.png",
       "description": "油管视频",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/YouTube.png"

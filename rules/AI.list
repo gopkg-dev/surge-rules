@@ -18,6 +18,7 @@
 #   - custom/OpenAI.list
 #   - custom/Claude.list
 #   - custom/Gemini.list
+#   - custom/Grok.list
 #   - custom/AI.list
 
 DOMAIN,alkalicore-pa.clients6.google.com

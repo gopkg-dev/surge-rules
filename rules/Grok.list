@@ -1,0 +1,14 @@
+# NAME: Grok
+# DESCRIPTION: xAI / Grok
+# TOTAL: 5
+# DOMAIN-SUFFIX: 5
+# SOURCES:
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list
+# CUSTOM:
+#   - custom/Grok.list
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai

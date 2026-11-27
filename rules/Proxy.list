@@ -1,13 +1,11 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 28147
+# TOTAL: 28130
 # DOMAIN: 1823
 # DOMAIN-SUFFIX: 26160
 # DOMAIN-KEYWORD: 57
 # IP-CIDR: 86
 # IP-CIDR6: 4
-# PROCESS-NAME: 8
-# USER-AGENT: 9
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list
 #   - https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
@@ -28144,20 +28142,3 @@ IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
-PROCESS-NAME,CoreLocationAgent
-PROCESS-NAME,WeatherWidget
-PROCESS-NAME,apsd
-PROCESS-NAME,com.apple.Maps
-PROCESS-NAME,com.apple.geod
-PROCESS-NAME,findmydevice-user-agent
-PROCESS-NAME,fmfd
-PROCESS-NAME,mapspushd
-USER-AGENT,Duolingo*
-USER-AGENT,OneDrive*
-USER-AGENT,PayPal*
-USER-AGENT,Roam*
-USER-AGENT,TwDramas
-USER-AGENT,WhatsApp*
-USER-AGENT,battleroyale*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,hearthstone*

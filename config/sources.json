@@ -65,6 +65,19 @@
       "custom": "custom/Gemini.list"
     },
     {
+      "name": "Grok",
+      "description": "xAI / Grok",
+      "force_no_resolve": true,
+      "min_rules": 3,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list"
+        }
+      ],
+      "custom": "custom/Grok.list"
+    },
+    {
       "name": "AI",
       "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity)",
       "force_no_resolve": true,
@@ -114,6 +127,7 @@
         "custom/OpenAI.list",
         "custom/Claude.list",
         "custom/Gemini.list",
+        "custom/Grok.list",
         "custom/AI.list"
       ]
     },
@@ -199,6 +213,38 @@
       ]
     },
     {
+      "name": "Twitter",
+      "description": "Twitter / X domains and IP CIDRs (all IP with no-resolve)",
+      "force_no_resolve": true,
+      "min_rules": 15,
+      "exclude_domains": [
+        "grok.com",
+        "grok.x.com",
+        "grokbot.com",
+        "grokipedia.com",
+        "x.ai"
+      ],
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list"
+        },
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list"
+        }
+      ],
+      "custom": "custom/Twitter.list"
+    },
+    {
       "name": "YouTube",
       "description": "YouTube streaming services",
       "force_no_resolve": true,
@@ -275,6 +321,10 @@
       "description": "Common overseas / proxy domains",
       "force_no_resolve": true,
       "min_rules": 1000,
+      "exclude_rule_types": [
+        "PROCESS-NAME",
+        "USER-AGENT"
+      ],
       "exclude_domains": [
         "ts.net"
       ],
