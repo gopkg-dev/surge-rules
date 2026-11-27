@@ -87,10 +87,10 @@ FINAL,Final,dns-failed
    - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/<Name>.png`
    - 包含：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
 
-2. **全球国家与地区国旗图标**（`icons/flags/<Country>.png`，262 个统一 `108×108` 圆角风格 PNG，来自 `Semporia/Hand-Painted-icon`）：
-   - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/flags/<Country>.png`
-   - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/flags/<Country>.png`
-   - 常用示例：`Hong_Kong.png`、`United_States.png`、`Japan.png`、`Taiwan.png`、`China.png`、`South_Korea.png`、`Singapore.png`、`Mexico.png`、`Canada.png`、`Germany.png`、`United_Kingdom.png`、`France.png`、`Netherlands.png`、`Australia.png`、`Brazil.png`、`Argentina.png`、`Turkey.png`、`Russia.png`、`Ukraine.png`、`India.png`、`Israel.png`、`United_Arab_Emirates.png`、`Greenland.png` 等（完整列表见 `icons/flags/` 目录）
+2. **全球国家与地区国旗图标**（`icons/flags/<ISO2>.png`，235 个统一 `108×108` 圆角风格 PNG，采用 **ISO 3166-1 alpha-2 两位大写国家代码**命名，来自 `Semporia/Hand-Painted-icon`）：
+   - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/flags/<CODE>.png`
+   - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/flags/<CODE>.png`
+   - 常用示例：`HK.png`（香港）、`US.png`（美国）、`JP.png`（日本）、`TW.png`（台湾）、`CN.png`（中国）、`KR.png`（韩国）、`SG.png`（新加坡）、`MX.png`（墨西哥）、`CA.png`（加拿大）、`DE.png`（德国）、`GB.png`（英国）、`FR.png`（法国）、`NL.png`（荷兰）、`AU.png`（澳大利亚）、`BR.png`（巴西）、`TR.png`（土耳其）、`RU.png`（俄罗斯）、`AE.png`（阿联酋）、`EU.png`（欧盟）等（完整列表见 `icons/flags/` 目录）
 
 ## 自定义维护
 
