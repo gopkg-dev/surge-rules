@@ -1,9 +1,9 @@
 # NAME: GlobalMedia
 # DESCRIPTION: International streaming media (Netflix, Disney+, Spotify, etc.)
-# TOTAL: 1282
+# TOTAL: 1279
 # DOMAIN: 46
 # DOMAIN-SUFFIX: 1098
-# DOMAIN-KEYWORD: 27
+# DOMAIN-KEYWORD: 24
 # IP-CIDR: 83
 # IP-CIDR6: 5
 # PROCESS-NAME: 3
@@ -1157,15 +1157,12 @@ DOMAIN-SUFFIX,zeetv.com
 DOMAIN-SUFFIX,zeeuk.com
 DOMAIN-SUFFIX,zeriamerikes.com
 DOMAIN-KEYWORD,-spotify-
-DOMAIN-KEYWORD,-spotify-com
-DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,dualstack.apiproxy-
-DOMAIN-KEYWORD,dualstack.apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,dualstack.ichnaea-web-
 DOMAIN-KEYWORD,hbogoasia
 DOMAIN-KEYWORD,japonx

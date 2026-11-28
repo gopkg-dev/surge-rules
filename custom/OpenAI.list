@@ -1,7 +1,10 @@
-# 手动补充的 OpenAI / ChatGPT / Codex 域名
+# 手动补充的 OpenAI / ChatGPT / Codex 域名与官方 IP/ASN
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
+IP-ASN,401518,no-resolve

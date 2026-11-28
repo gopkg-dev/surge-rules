@@ -1,10 +1,11 @@
 # NAME: OpenAI
 # DESCRIPTION: OpenAI / ChatGPT / Sora / Codex
-# TOTAL: 35
+# TOTAL: 33
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 25
+# DOMAIN-SUFFIX: 21
 # DOMAIN-KEYWORD: 1
-# IP-CIDR: 2
+# IP-CIDR: 3
+# IP-CIDR6: 1
 # IP-ASN: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list
@@ -32,18 +33,16 @@ DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
-IP-ASN,20473,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
+IP-ASN,401518,no-resolve

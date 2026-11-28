@@ -1,8 +1,8 @@
 # NAME: GitHub
 # DESCRIPTION: GitHub and related developer services
-# TOTAL: 60
-# DOMAIN: 29
-# DOMAIN-SUFFIX: 31
+# TOTAL: 62
+# DOMAIN: 28
+# DOMAIN-SUFFIX: 34
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
 # CUSTOM:
@@ -10,7 +10,6 @@
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,github-api.arkoselabs.com
-DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
 DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
@@ -43,6 +42,7 @@ DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,ghe.com
 DOMAIN-SUFFIX,git.io
+DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
 DOMAIN-SUFFIX,github.ai
 DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.career
@@ -66,5 +66,7 @@ DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,octocaptcha.com
 DOMAIN-SUFFIX,opensource.guide
+DOMAIN-SUFFIX,rawgit.com
+DOMAIN-SUFFIX,rawgithub.com
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,thegithubshop.com

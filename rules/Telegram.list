@@ -1,7 +1,7 @@
 # NAME: Telegram
 # DESCRIPTION: Telegram domains, IP CIDRs, and ASNs (all IP/ASN with no-resolve)
-# TOTAL: 42
-# DOMAIN-SUFFIX: 22
+# TOTAL: 44
+# DOMAIN-SUFFIX: 24
 # IP-CIDR: 10
 # IP-CIDR6: 4
 # IP-ASN: 5
@@ -10,6 +10,8 @@
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
 #   - https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TelegramASN.list
+# CUSTOM:
+#   - custom/Telegram.list
 
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app
@@ -18,6 +20,7 @@ DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one
@@ -27,6 +30,7 @@ DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,telegram.space
+DOMAIN-SUFFIX,telegramdownload.com
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,ton.org

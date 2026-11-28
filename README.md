@@ -4,12 +4,12 @@
 
 ## 特性
 
-- **多源聚合 + 实时更新**：融合 `MetaCubeX/meta-rules-dat`（基于 `v2fly/domain-list-community`）、`Rabbit-Spec/Surge`、`blackmatrix7/ios_rule_script` 等上游，每天 UTC 02:00（北京时间 10:00）自动同步。
+- **多源聚合 + 实时更新**：融合 `MetaCubeX/meta-rules-dat`（基于 `v2fly/domain-list-community`）、`Loyalsoldier/surge-rules`、`Hackl0us/GeoIP2-CN`、`gaoyifan/china-operator-ip`、`Rabbit-Spec/Surge`、`blackmatrix7/ios_rule_script` 等上游，每天 UTC 02:00（北京时间 10:00）自动同步。
 - **自动去重与压缩**：
-  - 剔除已被父级 `DOMAIN-SUFFIX` 覆盖的冗余子域名；
+  - 剔除已被父级 `DOMAIN-SUFFIX` 覆盖的冗余子域名，以及已被更短子串覆盖的冗余 `DOMAIN-KEYWORD`；
   - 合并重叠/相邻的 IPv4/IPv6 CIDR 网段；
   - 非 `ChinaCIDR` 规则集里的 `IP-CIDR` / `IP-CIDR6` / `IP-ASN` 强制附加 `no-resolve`，避免在代理规则前触发本地 DNS 泄露。
-- **AI 规则防误伤**：从 `OpenAI` / `Claude` / `AI` 规则中剔除了 `auth0.com`、`intercom.io`、`algolia.net`、`static.cloudflareinsights.com` 等公共第三方域名，避免普通网站误走昂贵的 AI 住宅代理节点；补齐了 `claude.com`、`clau.de`、`claudeusercontent.com`、`aistudio.google.com` 等最新域名。
+- **AI 规则防误伤**：从 `OpenAI` / `Claude` / `AI` 规则中剔除了 `IP-ASN,20473`（Vultr 误伤 ASN）以及 `auth0.com`、`intercom.io`、`algolia.net`、`stripe.com`、`sentry.io`、`segment.io`、`observeit.net`、`static.cloudflareinsights.com` 等公共第三方域名，避免普通网站误走昂贵的 AI 住宅代理节点；补齐了 OpenAI（`AS401518`）与 Anthropic（`AS399358`）官方 IP/ASN，以及 `claude.com`、`clau.de`、`claudeusercontent.com`、`modelcontextprotocol.*`、`aistudio.google.com` 等最新域名。
 - **本地覆写分离**：所有个人补充规则放在 `custom/`，定时同步只更新 `rules/`，且内容无实质变化时不产生多余提交。
 
 ## 规则列表

@@ -1,9 +1,9 @@
 # NAME: TikTok
 # DESCRIPTION: TikTok international streaming services
-# TOTAL: 65
+# TOTAL: 63
 # DOMAIN: 8
 # DOMAIN-SUFFIX: 51
-# DOMAIN-KEYWORD: 4
+# DOMAIN-KEYWORD: 2
 # PROCESS-NAME: 1
 # USER-AGENT: 1
 # SOURCES:
@@ -69,9 +69,7 @@ DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwstatic.com
-DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
-DOMAIN-KEYWORD,tiktokcdn
 PROCESS-NAME,com.zhiliaoapp.musically
 USER-AGENT,TikTok*

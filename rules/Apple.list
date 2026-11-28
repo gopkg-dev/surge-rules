@@ -1,9 +1,9 @@
 # NAME: Apple
 # DESCRIPTION: Apple services & iCloud
-# TOTAL: 1584
+# TOTAL: 1583
 # DOMAIN: 7
 # DOMAIN-SUFFIX: 1545
-# DOMAIN-KEYWORD: 5
+# DOMAIN-KEYWORD: 4
 # IP-CIDR: 10
 # IP-CIDR6: 3
 # PROCESS-NAME: 9
@@ -1567,7 +1567,6 @@ DOMAIN-SUFFIX,yourmonsterbeats.com
 DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,icloud.com.akadns.net
 DOMAIN-KEYWORD,icoudo
-DOMAIN-KEYWORD,icoudos
 DOMAIN-KEYWORD,testflight
 IP-CIDR,17.0.0.0/8,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve

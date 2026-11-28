@@ -1,5 +1,6 @@
-# 手动补充的 Twitter / X 域名
+# 手动补充的 Twitter / X 域名与 IP 段
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,t.co
+IP-CIDR,104.244.40.0/21,no-resolve

@@ -222,9 +222,13 @@ def optimize_rules(
     force_no_resolve: bool,
     exclude_domains: list[str],
     exclude_rule_types: list[str] | None = None,
+    exclude_asns: list[int | str] | None = None,
+    exclude_keywords: list[str] | None = None,
 ) -> tuple[list[str], Counter[str]]:
     excluded = {d.strip().lower().rstrip(".") for d in exclude_domains if d.strip()}
     excluded_types = {t.strip().upper() for t in (exclude_rule_types or []) if t.strip()}
+    excluded_asns = {int(str(a).strip()) for a in (exclude_asns or []) if str(a).strip().isdigit()}
+    excluded_keywords = {k.strip().lower() for k in (exclude_keywords or []) if k.strip()}
 
     domains: set[str] = set()
     suffixes: set[str] = set()
@@ -247,13 +251,16 @@ def optimize_rules(
         elif rule_type == "DOMAIN-WILDCARD":
             wildcards.add(value)
         elif rule_type == "DOMAIN-KEYWORD":
-            keywords.add(value)
+            if value not in excluded_keywords:
+                keywords.add(value)
         elif rule_type == "IP-CIDR":
             ipv4_nets.append(ipaddress.IPv4Network(value, strict=False))
         elif rule_type == "IP-CIDR6":
             ipv6_nets.append(ipaddress.IPv6Network(value, strict=False))
         elif rule_type == "IP-ASN":
-            asns.add(int(value))
+            asn_int = int(value)
+            if asn_int not in excluded_asns:
+                asns.add(asn_int)
         else:
             others.setdefault(rule_type, set()).add(value)
 
@@ -265,6 +272,11 @@ def optimize_rules(
     # Prune redundant DOMAIN covered by any DOMAIN-SUFFIX
     pruned_domains = {
         d for d in domains if not has_parent_suffix(d, pruned_suffixes, include_self=True)
+    }
+
+    # Prune redundant DOMAIN-KEYWORD covered by a shorter substring DOMAIN-KEYWORD
+    pruned_keywords = {
+        k for k in keywords if not any(other != k and other in k for other in keywords)
     }
 
     # Collapse overlapping/adjacent CIDR ranges
@@ -288,7 +300,7 @@ def optimize_rules(
         lines.append(f"DOMAIN-WILDCARD,{w}")
         counts["DOMAIN-WILDCARD"] += 1
 
-    for k in sorted(keywords):
+    for k in sorted(pruned_keywords):
         lines.append(f"DOMAIN-KEYWORD,{k}")
         counts["DOMAIN-KEYWORD"] += 1
 
@@ -382,6 +394,8 @@ def build_all(check_only: bool = False) -> list[dict[str, Any]]:
             force_no_resolve=bool(spec.get("force_no_resolve", True)),
             exclude_domains=spec.get("exclude_domains", []),
             exclude_rule_types=spec.get("exclude_rule_types", []),
+            exclude_asns=spec.get("exclude_asns", []),
+            exclude_keywords=spec.get("exclude_keywords", []),
         )
 
         min_rules = int(spec.get("min_rules", 1))

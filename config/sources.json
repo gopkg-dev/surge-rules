@@ -5,6 +5,9 @@
       "description": "OpenAI / ChatGPT / Sora / Codex",
       "force_no_resolve": true,
       "min_rules": 10,
+      "exclude_asns": [
+        20473
+      ],
       "exclude_domains": [
         "algolia.net",
         "auth0.com",
@@ -13,7 +16,11 @@
         "intercom.io",
         "intercomcdn.com",
         "launchdarkly.com",
-        "static.cloudflareinsights.com"
+        "observeit.net",
+        "segment.io",
+        "sentry.io",
+        "static.cloudflareinsights.com",
+        "stripe.com"
       ],
       "sources": [
         {
@@ -79,9 +86,12 @@
     },
     {
       "name": "AI",
-      "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity)",
+      "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity, Cursor, Copilot, etc.)",
       "force_no_resolve": true,
       "min_rules": 30,
+      "exclude_asns": [
+        20473
+      ],
       "exclude_domains": [
         "algolia.net",
         "auth0.com",
@@ -91,7 +101,11 @@
         "intercom.io",
         "intercomcdn.com",
         "launchdarkly.com",
-        "static.cloudflareinsights.com"
+        "observeit.net",
+        "segment.io",
+        "sentry.io",
+        "static.cloudflareinsights.com",
+        "stripe.com"
       ],
       "sources": [
         {
@@ -210,7 +224,8 @@
           "type": "surge_ruleset",
           "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TelegramASN.list"
         }
-      ]
+      ],
+      "custom": "custom/Telegram.list"
     },
     {
       "name": "Twitter",
@@ -362,6 +377,10 @@
         {
           "type": "surge_ruleset",
           "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list"
+        },
+        {
+          "type": "surge_ruleset",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt"
         }
       ],
       "custom": "custom/China.list"
@@ -379,6 +398,18 @@
         {
           "type": "surge_ruleset",
           "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list"
+        },
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt"
+        },
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
+        },
+        {
+          "type": "metacubex_ip",
+          "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt"
         }
       ]
     }
