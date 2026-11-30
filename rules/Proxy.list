@@ -1,8 +1,8 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 28128
+# TOTAL: 28129
 # DOMAIN: 1818
-# DOMAIN-SUFFIX: 26163
+# DOMAIN-SUFFIX: 26164
 # DOMAIN-KEYWORD: 57
 # IP-CIDR: 86
 # IP-CIDR6: 4
@@ -22645,6 +22645,7 @@ DOMAIN-SUFFIX,sneakme.net
 DOMAIN-SUFFIX,snjulebu.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snmc.io
 DOMAIN-SUFFIX,snow.me
