@@ -1,12 +1,9 @@
 # NAME: YouTube
 # DESCRIPTION: YouTube streaming services
-# TOTAL: 186
+# TOTAL: 179
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 179
+# DOMAIN-SUFFIX: 177
 # DOMAIN-KEYWORD: 1
-# IP-CIDR: 2
-# IP-CIDR6: 1
-# USER-AGENT: 2
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
 #   - https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/YouTube.list
@@ -15,9 +12,7 @@ DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
-DOMAIN-SUFFIX,video.google.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
@@ -192,8 +187,3 @@ DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-KEYWORD,youtube
-IP-CIDR,172.110.32.0/21,no-resolve
-IP-CIDR,216.73.80.0/20,no-resolve
-IP-CIDR6,2620:120:e000::/40,no-resolve
-USER-AGENT,*youtube*
-USER-AGENT,YouTube*
