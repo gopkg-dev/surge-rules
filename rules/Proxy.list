@@ -1,8 +1,8 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 26638
+# TOTAL: 26641
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 26526
+# DOMAIN-SUFFIX: 26529
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 9
 # IP-CIDR6: 4
@@ -18118,6 +18118,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbjar1205.pro
 DOMAIN-SUFFIX,pbs.org
@@ -23796,6 +23797,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,victimsofcommunism.org
 DOMAIN-SUFFIX,vid.me
 DOMAIN-SUFFIX,vidble.com
@@ -26039,6 +26041,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw

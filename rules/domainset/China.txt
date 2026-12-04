@@ -2152,6 +2152,7 @@ xtratime.qcomgeo2.com
 .15scsc.com
 .15sn.com
 .15tianqi.com
+.15tqj.com
 .15tqw.com
 .15wkd6i45lq3.com
 .15xdd.com
@@ -10785,6 +10786,7 @@ xtratime.qcomgeo2.com
 .aibookba.com
 .aibreeno.com
 .aibrm.com
+.aibsd.com
 .aibwz.asia
 .aic707.com
 .aicai.com
@@ -43298,6 +43300,7 @@ xtratime.qcomgeo2.com
 .haishuokj.com
 .haishuu.com
 .haita.io
+.haita.tv
 .haitaibrowser.com
 .haitaichina.com
 .haitakuajing.com
@@ -45009,6 +45012,7 @@ xtratime.qcomgeo2.com
 .hellogithub.com
 .hellogitlab.com
 .helloglobal.com
+.hellogroup.com
 .hellogroup.vip
 .hellogslb.com
 .hellohuohu.com
@@ -49619,6 +49623,7 @@ xtratime.qcomgeo2.com
 .hzmeizhuo.com
 .hzmest.com
 .hzmetro.com
+.hzmetro.net
 .hzmgdj.com
 .hzmixc.com
 .hzmkdq.com
@@ -57048,6 +57053,7 @@ xtratime.qcomgeo2.com
 .jxiaolan.com
 .jxic.com
 .jximage.com
+.jxinplay.com
 .jxjatv.com
 .jxjdgy.com
 .jxjee.com
@@ -66722,6 +66728,7 @@ xtratime.qcomgeo2.com
 .mocache.com
 .mocafilm.com
 .mocartoon.com
+.mocdn.net
 .mochafengbao.com
 .mochateam.com
 .mochi.website
@@ -70529,6 +70536,7 @@ xtratime.qcomgeo2.com
 .nswyun.com
 .nswzs.com
 .nsxdns.com
+.nsxdns.net
 .nsxww.com
 .nsydt.com
 .nsynu.com
@@ -78146,6 +78154,7 @@ xtratime.qcomgeo2.com
 .rotora-china.com
 .rotorgroup.com
 .rouding.com
+.roudns.com
 .rouexdmv.com
 .roujiaosuo.com
 .roukabz.com
@@ -101055,6 +101064,7 @@ xtratime.qcomgeo2.com
 .xmfunny.com
 .xmfxgjzx.com
 .xmgd.com
+.xmgdjt.net
 .xmgouemc.com
 .xmgps.com
 .xmgsd.com
@@ -101233,6 +101243,7 @@ xtratime.qcomgeo2.com
 .xn--bjq584at06c.shop
 .xn--btvs3aw8fhtbms310k.com
 .xn--bxyy83e.net
+.xn--ces58mzziik1c.com
 .xn--cesw6hd3s99f.com
 .xn--cesx3oukw29l.com
 .xn--chq84itwgrb674blm6f.com
