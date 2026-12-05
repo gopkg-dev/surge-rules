@@ -1,8 +1,8 @@
 # NAME: China
 # DESCRIPTION: Mainland China domains (complete list for zero-DNS-overhead direct routing)
-# TOTAL: 112453
+# TOTAL: 112452
 # DOMAIN: 359
-# DOMAIN-SUFFIX: 112093
+# DOMAIN-SUFFIX: 112092
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
@@ -13671,7 +13671,6 @@ DOMAIN-SUFFIX,axfys.com
 DOMAIN-SUFFIX,axhimalayancc.com
 DOMAIN-SUFFIX,axhub.im
 DOMAIN-SUFFIX,axiang.com
-DOMAIN-SUFFIX,axiba66.com
 DOMAIN-SUFFIX,axilone-shunhua.com
 DOMAIN-SUFFIX,axinsur.com
 DOMAIN-SUFFIX,axisfluid.com

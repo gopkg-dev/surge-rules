@@ -1,8 +1,8 @@
 # NAME: AI
 # DESCRIPTION: Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity, Cursor, Copilot, etc.)
-# TOTAL: 150
+# TOTAL: 152
 # DOMAIN: 24
-# DOMAIN-SUFFIX: 114
+# DOMAIN-SUFFIX: 116
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -144,6 +144,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,poe.com
@@ -151,6 +152,7 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
