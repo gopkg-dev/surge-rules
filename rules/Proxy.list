@@ -1,8 +1,8 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 26646
+# TOTAL: 26652
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 26534
+# DOMAIN-SUFFIX: 26540
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 9
 # IP-CIDR6: 4
@@ -4887,6 +4887,9 @@ DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -8906,7 +8909,9 @@ DOMAIN-SUFFIX,fetishshrine.com
 DOMAIN-SUFFIX,fetlife.com
 DOMAIN-SUFFIX,ff.im
 DOMAIN-SUFFIX,ffacebook.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffddff.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fffdm.com
 DOMAIN-SUFFIX,fffucked.com
 DOMAIN-SUFFIX,fflick.com
@@ -25097,6 +25102,7 @@ DOMAIN-SUFFIX,wsjmediakit.com
 DOMAIN-SUFFIX,wsjplus.com
 DOMAIN-SUFFIX,wsjshop.com
 DOMAIN-SUFFIX,wsjwine.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wtfpass.com
 DOMAIN-SUFFIX,wtfpeople.com
 DOMAIN-SUFFIX,wtmobile.com
