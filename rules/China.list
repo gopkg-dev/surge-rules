@@ -1,8 +1,8 @@
 # NAME: China
 # DESCRIPTION: Mainland China domains (complete list for zero-DNS-overhead direct routing)
-# TOTAL: 112677
+# TOTAL: 112680
 # DOMAIN: 359
-# DOMAIN-SUFFIX: 112317
+# DOMAIN-SUFFIX: 112320
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
@@ -16844,6 +16844,7 @@ DOMAIN-SUFFIX,bjxyjy.com
 DOMAIN-SUFFIX,bjxzlou.com
 DOMAIN-SUFFIX,bjyah.com
 DOMAIN-SUFFIX,bjyald.com
+DOMAIN-SUFFIX,bjybzjx.com
 DOMAIN-SUFFIX,bjyc.online
 DOMAIN-SUFFIX,bjycwa.com
 DOMAIN-SUFFIX,bjycxh.com
@@ -17112,6 +17113,7 @@ DOMAIN-SUFFIX,bluetime.com
 DOMAIN-SUFFIX,bluetowngroup.com
 DOMAIN-SUFFIX,bluetrum.com
 DOMAIN-SUFFIX,bluewhaleremote.com
+DOMAIN-SUFFIX,blueyeeeee.xyz
 DOMAIN-SUFFIX,bluezz.net
 DOMAIN-SUFFIX,blurdev.com
 DOMAIN-SUFFIX,blw.moe
@@ -87401,6 +87403,7 @@ DOMAIN-SUFFIX,sztaijier.com
 DOMAIN-SUFFIX,sztalent.org
 DOMAIN-SUFFIX,sztanzo.com
 DOMAIN-SUFFIX,sztara.com
+DOMAIN-SUFFIX,sztbkj.com
 DOMAIN-SUFFIX,sztc.com
 DOMAIN-SUFFIX,sztcg.com
 DOMAIN-SUFFIX,sztd123.com
