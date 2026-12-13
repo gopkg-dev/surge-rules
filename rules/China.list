@@ -1,8 +1,8 @@
 # NAME: China
 # DESCRIPTION: Mainland China domains (complete list for zero-DNS-overhead direct routing)
-# TOTAL: 112680
+# TOTAL: 112681
 # DOMAIN: 359
-# DOMAIN-SUFFIX: 112320
+# DOMAIN-SUFFIX: 112321
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
@@ -107915,6 +107915,7 @@ DOMAIN-SUFFIX,z701.com
 DOMAIN-SUFFIX,z7xz.com
 DOMAIN-SUFFIX,z82a3814j5.com
 DOMAIN-SUFFIX,z888.net
+DOMAIN-SUFFIX,z8api.com
 DOMAIN-SUFFIX,z8cqv59kh3ip.com
 DOMAIN-SUFFIX,z8q.cc
 DOMAIN-SUFFIX,z99.biz
