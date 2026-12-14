@@ -15518,7 +15518,6 @@ xtratime.qcomgeo2.com
 .betaflare.com
 .betahub.tech
 .betaidc.com
-.betaints.com
 .betamao.me
 .betaquantity.com
 .betasmart.tech
@@ -89169,6 +89168,7 @@ xtratime.qcomgeo2.com
 .theantiagingshow.com
 .thearenacapital.com
 .theateliercouture.com
+.theatomdata.com
 .thebeastshop.com
 .thebeijinger.com
 .thebeijingnews.com
