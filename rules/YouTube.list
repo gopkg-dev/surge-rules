@@ -1,8 +1,8 @@
 # NAME: YouTube
 # DESCRIPTION: YouTube streaming services
-# TOTAL: 179
+# TOTAL: 180
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 177
+# DOMAIN-SUFFIX: 178
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

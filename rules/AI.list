@@ -1,8 +1,8 @@
 # NAME: AI
 # DESCRIPTION: Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity, Cursor, Copilot, etc.)
-# TOTAL: 159
+# TOTAL: 160
 # DOMAIN: 30
-# DOMAIN-SUFFIX: 117
+# DOMAIN-SUFFIX: 118
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -104,6 +104,7 @@ DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
