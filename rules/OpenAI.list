@@ -1,8 +1,8 @@
 # NAME: OpenAI
 # DESCRIPTION: OpenAI / ChatGPT / Sora / Codex
-# TOTAL: 35
+# TOTAL: 36
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 23
+# DOMAIN-SUFFIX: 24
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
@@ -38,6 +38,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
