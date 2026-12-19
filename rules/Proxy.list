@@ -1,8 +1,8 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 26726
+# TOTAL: 26727
 # DOMAIN: 102
-# DOMAIN-SUFFIX: 26610
+# DOMAIN-SUFFIX: 26611
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 9
 # IP-CIDR6: 4
@@ -13120,6 +13120,7 @@ DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com

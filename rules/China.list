@@ -1,8 +1,8 @@
 # NAME: China
 # DESCRIPTION: Mainland China domains (complete list for zero-DNS-overhead direct routing)
-# TOTAL: 112625
+# TOTAL: 112629
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 112616
+# DOMAIN-SUFFIX: 112620
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
@@ -37594,6 +37594,7 @@ DOMAIN-SUFFIX,geohey.com
 DOMAIN-SUFFIX,geoidc.com
 DOMAIN-SUFFIX,geolong.com
 DOMAIN-SUFFIX,geometryauto.com
+DOMAIN-SUFFIX,geometryworkshopgames.com
 DOMAIN-SUFFIX,geons.host
 DOMAIN-SUFFIX,geosheen.com
 DOMAIN-SUFFIX,geospatialsmart.com
@@ -77062,6 +77063,7 @@ DOMAIN-SUFFIX,radius-america.com
 DOMAIN-SUFFIX,radleybagssaleuk.org
 DOMAIN-SUFFIX,radnova.com
 DOMAIN-SUFFIX,rafflesmedicalchina.com
+DOMAIN-SUFFIX,ragbear.com
 DOMAIN-SUFFIX,ragdgs.com
 DOMAIN-SUFFIX,rahisystems-cn.com
 DOMAIN-SUFFIX,raidc.com
@@ -96285,6 +96287,7 @@ DOMAIN-SUFFIX,whmvc.net
 DOMAIN-SUFFIX,whmxrj.com
 DOMAIN-SUFFIX,whmylike.cc
 DOMAIN-SUFFIX,whmzkf.com
+DOMAIN-SUFFIX,whmzwltech.com
 DOMAIN-SUFFIX,whnewcando.com
 DOMAIN-SUFFIX,whnfc.com
 DOMAIN-SUFFIX,whnyd.com
@@ -111558,6 +111561,7 @@ DOMAIN-SUFFIX,zp365.com
 DOMAIN-SUFFIX,zp515.com
 DOMAIN-SUFFIX,zparking-tech.com
 DOMAIN-SUFFIX,zpascal.net
+DOMAIN-SUFFIX,zpath.vip
 DOMAIN-SUFFIX,zpb365.com
 DOMAIN-SUFFIX,zpc-cn.com
 DOMAIN-SUFFIX,zpcdi.com
