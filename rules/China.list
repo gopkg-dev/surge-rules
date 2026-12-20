@@ -1,8 +1,8 @@
 # NAME: China
 # DESCRIPTION: Mainland China domains (complete list for zero-DNS-overhead direct routing)
-# TOTAL: 112629
+# TOTAL: 112630
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 112620
+# DOMAIN-SUFFIX: 112621
 # DOMAIN-KEYWORD: 1
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
@@ -34956,6 +34956,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
