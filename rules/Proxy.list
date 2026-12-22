@@ -1,8 +1,8 @@
 # NAME: Proxy
 # DESCRIPTION: Common overseas / proxy domains
-# TOTAL: 26770
+# TOTAL: 26771
 # DOMAIN: 102
-# DOMAIN-SUFFIX: 26654
+# DOMAIN-SUFFIX: 26655
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 9
 # IP-CIDR6: 4
@@ -24319,6 +24319,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca
