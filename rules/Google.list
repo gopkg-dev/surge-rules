@@ -1,8 +1,8 @@
 # NAME: Google
 # DESCRIPTION: Google services
-# TOTAL: 856
+# TOTAL: 857
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 833
+# DOMAIN-SUFFIX: 834
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 2
 # SOURCES:
@@ -48,6 +48,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
