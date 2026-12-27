@@ -51,6 +51,11 @@
       "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/grok.png"
     },
     {
+      "name": "Muse.png",
+      "description": "Meta Muse / Meta AI",
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/meta-color.png"
+    },
+    {
       "name": "GitHub.png",
       "description": "GitHub",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png"

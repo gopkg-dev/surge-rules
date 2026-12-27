@@ -21,7 +21,8 @@
 | `Claude.list` | Anthropic / Claude / Claude Code | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Claude.list` |
 | `Gemini.list` | Google Gemini / AI Studio / DeepMind | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Gemini.list` |
 | `Grok.list` | xAI / Grok（含 `grok.x.com`） | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Grok.list` |
-| `AI.list` | 综合 AI（OpenAI + Claude + Gemini + xAI + Perplexity） | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/AI.list` |
+| `Muse.list` | Meta Muse / Meta AI（含 `ecto1` / `metaaivm` / 精准鉴权域名） | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Muse.list` |
+| `AI.list` | 综合 AI（OpenAI + Claude + Gemini + xAI + Meta Muse + Perplexity） | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/AI.list` |
 | `GitHub.list` | GitHub 及开发相关域名 | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/GitHub.list` |
 | `PayPal.list` | PayPal 支付 | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/PayPal.list` |
 | `Apple.list` | 苹果服务与 iCloud | `https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Apple.list` |
@@ -62,6 +63,7 @@ RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Open
 RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Claude.list,Claude
 RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Gemini.list,Gemini
 RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Grok.list,Grok
+RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/Muse.list,Muse
 
 # > 开发与支付
 RULE-SET,https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/rules/GitHub.list,GitHub
@@ -93,10 +95,10 @@ FINAL,Final,dns-failed
 
 所有策略组图标已托管在仓库 `icons/` 目录，分为两类：
 
-1. **服务与核心图标**（`icons/<Name>.png`，22 个）：
+1. **服务与核心图标**（`icons/<Name>.png`，23 个）：
    - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/<Name>.png`
    - CDN：`https://cdn.jsdelivr.net/gh/gopkg-dev/surge-rules@main/icons/<Name>.png`
-   - 包含：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`X.png`、`Twitter.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
+   - 包含：`Surge.png`、`Proxy.png`、`Direct.png`、`Final.png`、`Tailscale.png`、`AI.png`、`ChatGPT.png`、`Claude.png`、`Gemini.png`、`Grok.png`、`Muse.png`、`GitHub.png`、`PayPal.png`、`Google.png`、`Apple.png`、`Microsoft.png`、`Telegram.png`、`X.png`、`Twitter.png`、`YouTube.png`、`TikTok.png`、`ChinaMedia.png`、`GlobalMedia.png`
 
 2. **全球国家与地区国旗图标**（`icons/flags/<ISO2>.png`，235 个统一 `108×108` 圆角风格 PNG，采用 **ISO 3166-1 alpha-2 两位大写国家代码**命名，来自 `Semporia/Hand-Painted-icon`）：
    - Raw：`https://raw.githubusercontent.com/gopkg-dev/surge-rules/main/icons/flags/<CODE>.png`

@@ -85,8 +85,21 @@
       "custom": "custom/Grok.list"
     },
     {
+      "name": "Muse",
+      "description": "Meta Muse / Meta AI / Secure VM / ecto1",
+      "force_no_resolve": true,
+      "min_rules": 10,
+      "sources": [
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta-ai.list"
+        }
+      ],
+      "custom": "custom/Muse.list"
+    },
+    {
       "name": "AI",
-      "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Perplexity, Cursor, Copilot, etc.)",
+      "description": "Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Meta Muse, Perplexity, Cursor, Copilot, etc.)",
       "force_no_resolve": true,
       "min_rules": 30,
       "exclude_asns": [
@@ -135,6 +148,10 @@
         {
           "type": "metacubex_domain",
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list"
+        },
+        {
+          "type": "metacubex_domain",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta-ai.list"
         }
       ],
       "custom_files": [
@@ -142,6 +159,7 @@
         "custom/Claude.list",
         "custom/Gemini.list",
         "custom/Grok.list",
+        "custom/Muse.list",
         "custom/AI.list"
       ]
     },

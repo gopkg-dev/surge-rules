@@ -1,0 +1,17 @@
+# Meta Muse / ecto1 核心与后端域名
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+
+# Meta AI / Secure VM / 用户产物沙箱
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+
+# Meta 登录鉴权与 Muse 专属静态资源（精准匹配，不误伤 Facebook/IG 主站）
+DOMAIN-SUFFIX,auth.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,nest-static.fbcdn.net
