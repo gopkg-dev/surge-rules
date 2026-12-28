@@ -1,8 +1,8 @@
 # NAME: ChinaCIDR
 # DESCRIPTION: Mainland China IPv4/IPv6 CIDR fallback (intentionally resolves DNS)
-# TOTAL: 8152
+# TOTAL: 8153
 # IP-CIDR: 6863
-# IP-CIDR6: 1289
+# IP-CIDR6: 1290
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list
 #   - https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list
@@ -6903,6 +6903,7 @@ IP-CIDR6,2001:dc7:4000::/34
 IP-CIDR6,2001:dc7:8000::/33
 IP-CIDR6,2001:dd8:1::/48
 IP-CIDR6,2001:dd9::/48
+IP-CIDR6,2001:df1:2b40::/48
 IP-CIDR6,2001:df5:7800::/48
 IP-CIDR6,2001:4510:400::/40
 IP-CIDR6,2001:4510:1480::/41
