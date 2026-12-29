@@ -1,8 +1,8 @@
 # NAME: Gemini
 # DESCRIPTION: Google Gemini / AI Studio / DeepMind
-# TOTAL: 65
-# DOMAIN: 28
-# DOMAIN-SUFFIX: 34
+# TOTAL: 67
+# DOMAIN: 29
+# DOMAIN-SUFFIX: 35
 # DOMAIN-KEYWORD: 3
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list
@@ -36,6 +36,7 @@ DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ai.dev
@@ -71,6 +72,7 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles

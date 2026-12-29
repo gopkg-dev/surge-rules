@@ -1,6 +1,7 @@
 # NAME: Twitter
 # DESCRIPTION: Twitter / X domains and IP CIDRs (all IP with no-resolve)
-# TOTAL: 46
+# TOTAL: 47
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 26
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 16
@@ -13,6 +14,7 @@
 # CUSTOM:
 #   - custom/Twitter.list
 
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,periscope.tv
