@@ -1,8 +1,8 @@
 # NAME: AI
 # DESCRIPTION: Combined AI services (OpenAI, Claude, Gemini, xAI/Grok, Meta Muse, Perplexity, Cursor, Copilot, etc.)
-# TOTAL: 181
+# TOTAL: 182
 # DOMAIN: 41
-# DOMAIN-SUFFIX: 128
+# DOMAIN-SUFFIX: 129
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -129,6 +129,7 @@ DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com

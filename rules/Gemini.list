@@ -1,8 +1,8 @@
 # NAME: Gemini
 # DESCRIPTION: Google Gemini / AI Studio / DeepMind
-# TOTAL: 67
+# TOTAL: 68
 # DOMAIN: 29
-# DOMAIN-SUFFIX: 35
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 3
 # SOURCES:
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list
@@ -60,6 +60,7 @@ DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google

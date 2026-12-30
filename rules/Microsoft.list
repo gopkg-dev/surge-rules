@@ -1,8 +1,8 @@
 # NAME: Microsoft
 # DESCRIPTION: Microsoft services (excl. GitHub)
-# TOTAL: 664
+# TOTAL: 666
 # DOMAIN: 17
-# DOMAIN-SUFFIX: 645
+# DOMAIN-SUFFIX: 647
 # DOMAIN-KEYWORD: 2
 # SOURCES:
 #   - https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Microsoft.list
@@ -118,6 +118,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -269,6 +270,7 @@ DOMAIN-SUFFIX,ie9.com
 DOMAIN-SUFFIX,imaginecup.pl
 DOMAIN-SUFFIX,ingads.com
 DOMAIN-SUFFIX,insiderdevtour.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,internetexplorer.co
 DOMAIN-SUFFIX,internetexplorer.com
 DOMAIN-SUFFIX,intunewiki.com
