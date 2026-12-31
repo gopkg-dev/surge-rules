@@ -1,8 +1,8 @@
 # NAME: Google
 # DESCRIPTION: Google services
-# TOTAL: 872
+# TOTAL: 874
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 849
+# DOMAIN-SUFFIX: 851
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 2
 # SOURCES:
@@ -40,6 +40,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -499,6 +500,7 @@ DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com
